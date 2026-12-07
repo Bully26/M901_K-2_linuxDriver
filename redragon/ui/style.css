@@ -1,0 +1,239 @@
+/* Redragon Gaming Mouse 1-to-1 Dark Carbon & Crimson Theme */
+
+window, .main-bg {
+    background-color: #101114;
+    color: #e6e8ec;
+    font-family: "Cantarell", "Inter", "Noto Sans", sans-serif;
+}
+
+.rd-header {
+    background: linear-gradient(180deg, #1b1d23 0%, #131419 100%);
+    border-bottom: 2px solid #d91e2a;
+    padding: 10px 18px;
+}
+
+.rd-brand-title {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #ffffff;
+}
+
+.rd-brand-sub {
+    font-size: 11px;
+    font-weight: 600;
+    color: #ff4450;
+    letter-spacing: 0.8px;
+}
+
+.rd-status-ok {
+    background-color: #152b1c;
+    color: #5ee387;
+    border: 1px solid #2b6e3f;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.rd-status-offline {
+    background-color: #2d1618;
+    color: #ff737d;
+    border: 1px solid #8a2831;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.rd-nav-bar {
+    background-color: #15161b;
+    border-bottom: 1px solid #2a2c35;
+    padding: 6px 18px;
+}
+
+.rd-nav-btn {
+    background: #1d1f26;
+    color: #b7bcc7;
+    border: 1px solid #2f323d;
+    border-radius: 4px;
+    padding: 8px 22px;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.rd-nav-btn:hover {
+    background: #272a34;
+    color: #ffffff;
+    border-color: #d91e2a;
+}
+
+.rd-nav-btn:checked {
+    background: linear-gradient(180deg, #e0222f 0%, #a8121c 100%);
+    color: #ffffff;
+    border-color: #ff4754;
+}
+
+.rd-card {
+    background-color: #17181e;
+    border: 1px solid #2b2e38;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.rd-section-title {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ff3b47;
+    margin-bottom: 6px;
+}
+
+.rd-btn-row {
+    background-color: #1d1f27;
+    border: 1px solid #2c2f3a;
+    border-radius: 5px;
+    padding: 5px 8px;
+}
+
+.rd-btn-row:hover {
+    border-color: #d91e2a;
+}
+
+.rd-btn-row-selected {
+    background-color: #2a181c;
+    border: 1px solid #ff303e;
+    border-radius: 5px;
+    padding: 5px 8px;
+}
+
+.rd-pin {
+    background: rgba(20, 21, 26, 0.90);
+    color: #ffffff;
+    border: 2px solid #d91e2a;
+    border-radius: 999px;
+    min-width: 24px;
+    min-height: 24px;
+    padding: 0 5px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.rd-pin:hover, .rd-pin-active {
+    background: #d91e2a;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.rd-assign-btn {
+    background: #252832;
+    color: #f0f2f5;
+    border: 1px solid #3a3e4d;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+.rd-assign-btn:hover {
+    border-color: #ff3b47;
+    background: #2f3340;
+}
+
+.rd-footer {
+    background: linear-gradient(180deg, #16171c 0%, #101114 100%);
+    border-top: 2px solid #2c2e38;
+    padding: 10px 18px;
+}
+
+.rd-profile-btn {
+    background: #1e2028;
+    color: #c7cbd4;
+    border: 1px solid #343844;
+    border-radius: 4px;
+    padding: 7px 14px;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.rd-profile-btn:hover {
+    border-color: #d91e2a;
+    color: #ffffff;
+}
+
+.rd-profile-btn:checked {
+    background: #b81722;
+    color: #ffffff;
+    border-color: #ff4754;
+}
+
+.rd-apply-btn {
+    background: linear-gradient(180deg, #e82431 0%, #a3101a 100%);
+    color: #ffffff;
+    border: 1px solid #ff5c66;
+    border-radius: 5px;
+    padding: 8px 28px;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 1.2px;
+}
+
+.rd-apply-btn:hover {
+    background: linear-gradient(180deg, #ff2e3c 0%, #be1520 100%);
+}
+
+.rd-secondary-btn {
+    background: #232630;
+    color: #e6e8ec;
+    border: 1px solid #3b4050;
+    border-radius: 5px;
+    padding: 6px 14px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.rd-secondary-btn:hover {
+    border-color: #d91e2a;
+    background: #2d313d;
+}
+
+.rd-record-active {
+    background: #d91e2a;
+    color: #ffffff;
+    border: 1px solid #ff7a82;
+}
+
+scale trough {
+    background-color: #262933;
+    border-radius: 4px;
+    min-height: 6px;
+}
+
+scale highlight {
+    background-color: #d91e2a;
+    border-radius: 4px;
+}
+
+scale slider {
+    background-color: #ffffff;
+    border: 2px solid #d91e2a;
+    border-radius: 999px;
+    min-width: 16px;
+    min-height: 16px;
+}
+
+switch {
+    background-color: #2b2e3a;
+    border: 1px solid #3f4454;
+}
+
+switch:checked {
+    background-color: #d91e2a;
+    border-color: #ff545f;
+}
+
+.rd-led-preview {
+    border-radius: 8px;
+    border: 2px solid #2f323d;
+    padding: 16px;
+}

@@ -1,0 +1,2 @@
+# Allow non-root userspace access to Redragon M901-K-2 / M901-W-2 (Holtek 04d9:fc5e) hidraw nodes
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="04d9", ATTRS{idProduct}=="fc5e", MODE="0666", TAG+="uaccess"

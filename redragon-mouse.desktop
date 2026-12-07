@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=REDRAGON Gaming Mouse
+Comment=Configure Redragon M901-K-2 / M901-W-2 (DPI, Buttons, Lighting, Macros)
+Exec=/home/bulzy/Downloads/anti/red_dragon/redragon-linux/redragon-mouse
+Icon=/home/bulzy/Downloads/anti/red_dragon/redragon-linux/assets/skin/mouse/2858.png
+Terminal=false
+Categories=Utility;HardwareSettings;GTK;
+StartupNotify=true
