@@ -122,9 +122,11 @@ class LightingTab(Gtk.Box):
             sw.set_tooltip_text(f"{name} ({rgb[0]}, {rgb[1]}, {rgb[2]})")
             prov = Gtk.CssProvider()
             prov.load_from_data(
-                f"button {{ background: rgb({rgb[0]}, {rgb[1]}, {rgb[2]}); "
-                "border: 1px solid #444959; border-radius: 5px; min-width: 28px; min-height: 28px; padding: 0; }}"
-                "button:hover {{ border-color: #ffffff; }}".encode("utf-8")
+                (
+                    f"button {{ background: rgb({rgb[0]}, {rgb[1]}, {rgb[2]}); "
+                    "border: 1px solid #444959; border-radius: 5px; min-width: 28px; min-height: 28px; padding: 0; }"
+                    "button:hover { border-color: #ffffff; }"
+                ).encode("utf-8")
             )
             sw.get_style_context().add_provider(prov, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION)
             self._swatch_providers.append(prov)

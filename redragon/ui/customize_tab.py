@@ -23,33 +23,33 @@ from .key_utils import gdk_keyval_to_hid, gdk_state_to_mod_mask
 
 SKIN_DIR = Path(__file__).resolve().parent.parent.parent / "assets" / "skin"
 
-# Pin positions normalized (0..1) on 2858.png (Top) and 2858_Side.png (Side)
+# Pin positions normalized (0..1) on 2858.png (Top 3/4 view) and 2858_Side.png (Side view)
 TOP_PIN_COORDS: dict[int, tuple[float, float, str]] = {
-    0: (0.44, 0.22, "1"),
-    1: (0.64, 0.22, "2"),
-    2: (0.54, 0.28, "3"),
-    3: (0.37, 0.24, "4"),
-    4: (0.54, 0.42, "5"),
-    5: (0.54, 0.51, "6"),
-    6: (0.34, 0.46, "7"),
-    40: (0.54, 0.14, "↑"),
-    41: (0.54, 0.35, "↓"),
+    0: (0.29, 0.65, "1"),   # Left Click
+    1: (0.13, 0.43, "2"),   # Right Click
+    2: (0.25, 0.47, "3"),   # Middle Click (scroll wheel)
+    3: (0.40, 0.72, "4"),   # Fire Key (front-left thumb corner)
+    4: (0.39, 0.29, "5"),   # DPI - (front spine button)
+    5: (0.48, 0.21, "6"),   # DPI + (middle spine button)
+    6: (0.57, 0.14, "7"),   # Mode / Top (rear spine button)
+    40: (0.30, 0.38, "↑"),  # Scroll Up
+    41: (0.19, 0.57, "↓"),  # Scroll Down
 }
 
-# 12 thumb buttons (4 columns x 3 rows on the side grid)
+# 12 thumb buttons on 2858_Side.png (4 columns x 3 rows, bottom-to-top)
 SIDE_PIN_COORDS: dict[int, tuple[float, float, str]] = {
-    20: (0.38, 0.46, "1"),
-    21: (0.46, 0.46, "2"),
-    22: (0.54, 0.46, "3"),
-    23: (0.62, 0.46, "4"),
-    24: (0.38, 0.59, "5"),
-    25: (0.46, 0.59, "6"),
-    26: (0.54, 0.59, "7"),
-    27: (0.62, 0.59, "8"),
-    28: (0.38, 0.72, "9"),
-    29: (0.46, 0.72, "10"),
-    30: (0.54, 0.72, "11"),
-    31: (0.62, 0.72, "12"),
+    20: (0.430, 0.707, "1"),
+    21: (0.425, 0.576, "2"),
+    22: (0.422, 0.457, "3"),
+    23: (0.501, 0.695, "4"),
+    24: (0.492, 0.568, "5"),
+    25: (0.489, 0.441, "6"),
+    26: (0.580, 0.687, "7"),
+    27: (0.578, 0.555, "8"),
+    28: (0.570, 0.428, "9"),
+    29: (0.652, 0.672, "10"),
+    30: (0.646, 0.544, "11"),
+    31: (0.641, 0.422, "12"),
 }
 
 FUNCTION_CATEGORIES: list[tuple[str, list[tuple[str, int]]]] = [
@@ -555,7 +555,8 @@ class CustomizeTab(Gtk.Box):
             pin.add_css_class("rd-pin")
             pin.connect("clicked", lambda _b, bid=btn_id, v=view_name: self._edit_button(bid, v))
             self._pin_buttons[btn_id] = pin
-            fixed.put(pin, int(nx * width) - 13, int(ny * height) - 13)
+            half = 14 if len(text) > 1 else 13
+            fixed.put(pin, int(nx * width) - half, int(ny * height) - 13)
 
         return fixed
 
