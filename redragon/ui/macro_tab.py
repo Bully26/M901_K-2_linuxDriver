@@ -59,6 +59,13 @@ class MacroTab(Gtk.Box):
         self._macro_listbox = Gtk.ListBox()
         self._macro_listbox.set_selection_mode(Gtk.SelectionMode.SINGLE)
         self._macro_listbox.connect("row-selected", self._on_macro_selected)
+        macro_ph = Gtk.Label(
+            label="No macros yet.\nClick New or Import .MSMACRO below.",
+            justify=Gtk.Justification.CENTER,
+        )
+        macro_ph.set_wrap(True)
+        macro_ph.add_css_class("rd-empty-hint")
+        self._macro_listbox.set_placeholder(macro_ph)
         scroll_list.set_child(self._macro_listbox)
         left_card.append(scroll_list)
 
@@ -116,6 +123,13 @@ class MacroTab(Gtk.Box):
 
         self._event_listbox = Gtk.ListBox()
         self._event_listbox.set_selection_mode(Gtk.SelectionMode.SINGLE)
+        ev_ph = Gtk.Label(
+            label="No recorded actions yet.\nSelect/create a macro, then click Start Recording or use + Delay / + Click below.",
+            justify=Gtk.Justification.CENTER,
+        )
+        ev_ph.set_wrap(True)
+        ev_ph.add_css_class("rd-empty-hint")
+        self._event_listbox.set_placeholder(ev_ph)
         ev_scroll.set_child(self._event_listbox)
         mid_card.append(ev_scroll)
 

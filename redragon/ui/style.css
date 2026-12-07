@@ -237,3 +237,111 @@ switch:checked {
     border: 2px solid #2f323d;
     padding: 16px;
 }
+
+/* Dark theme overrides for lists, inputs, spinbuttons, popovers, dropdowns */
+scrolledwindow,
+viewport,
+list {
+    background-color: #121318;
+    color: #e6e8ec;
+    border-radius: 6px;
+}
+
+list {
+    border: 1px solid #2a2d37;
+    padding: 4px;
+}
+
+list row {
+    background-color: transparent;
+    color: #e6e8ec;
+    border-radius: 4px;
+    padding: 2px 4px;
+}
+
+list row:hover {
+    background-color: #20232c;
+}
+
+list row:selected {
+    background-color: #a8121c;
+    color: #ffffff;
+}
+
+entry,
+spinbutton,
+spinbutton text {
+    background-color: #1c1e26;
+    color: #f0f2f5;
+    border-color: #353947;
+    border-radius: 5px;
+    caret-color: #ff4450;
+}
+
+spinbutton {
+    border: 1px solid #353947;
+}
+
+spinbutton button {
+    background-color: #242731;
+    color: #e6e8ec;
+    border: none;
+    border-left: 1px solid #353947;
+}
+
+spinbutton button:hover {
+    background-color: #323644;
+    color: #ffffff;
+}
+
+menubutton > button,
+dropdown > button {
+    background: #232630;
+    color: #e6e8ec;
+    border: 1px solid #3b4050;
+    border-radius: 5px;
+    padding: 6px 14px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+menubutton > button:hover,
+dropdown > button:hover {
+    border-color: #d91e2a;
+    background: #2d313d;
+}
+
+popover > contents {
+    background-color: #1a1c23;
+    color: #e6e8ec;
+    border: 1px solid #3a3e4d;
+    border-radius: 8px;
+}
+
+notebook > header {
+    background-color: #15161c;
+    border-bottom: 1px solid #2c2f3a;
+}
+
+notebook > header tab {
+    background-color: #1c1e26;
+    color: #b7bcc7;
+    padding: 6px 12px;
+    border-radius: 4px 4px 0 0;
+}
+
+notebook > header tab:checked {
+    background-color: #262934;
+    color: #ffffff;
+    border-bottom: 2px solid #d91e2a;
+}
+
+notebook > stack {
+    background-color: #14151a;
+}
+
+.rd-empty-hint {
+    color: #7c8294;
+    font-size: 12px;
+    padding: 18px;
+}
