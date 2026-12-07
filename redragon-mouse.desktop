@@ -2,9 +2,13 @@
 Version=1.0
 Type=Application
 Name=REDRAGON Gaming Mouse
+GenericName=Gaming Mouse Configurator
 Comment=Configure Redragon M901-K-2 / M901-W-2 (DPI, Buttons, Lighting, Macros)
-Exec=/home/bulzy/Downloads/anti/red_dragon/redragon-linux/redragon-mouse
-Icon=/home/bulzy/Downloads/anti/red_dragon/redragon-linux/assets/skin/mouse/2858.png
+Path=/home/bulzy/Downloads/anti/red_dragon/redragon-linux
+Exec=/usr/bin/python3 /home/bulzy/Downloads/anti/red_dragon/redragon-linux/redragon_app.py
+Icon=/home/bulzy/.local/share/icons/hicolor/256x256/apps/redragon-mouse.png
 Terminal=false
-Categories=Utility;HardwareSettings;GTK;
+Categories=Settings;HardwareSettings;GTK;
+Keywords=mouse;gaming;redragon;m901;dpi;rgb;macro;
 StartupNotify=true
+StartupWMClass=com.redragon.M901Linux
